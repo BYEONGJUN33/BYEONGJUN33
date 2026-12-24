@@ -1,16 +1,23 @@
-## Hi there 👋
+### 변화를 기다리고, 적응을 즐기는 사람입니다.
 
-<!--
-**BYEONGJUN33/BYEONGJUN33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+불편한 곳을 찾아 도구로 바꾸고, 결과가 나와도 그대로 믿지 않고 다시 확인합니다.
 
-Here are some ideas to get you started:
+#### 이렇게 일합니다
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **제안을 그대로 따르지 않습니다.** 집을 자동으로 꾸며 주자는 AI의 제안은 개성이 없어진다고 보고 거절했습니다. 대신 칸에 조각을 맞추는 방식을 골랐습니다.
+- **"통과했습니다"를 믿지 않습니다.** 다른 AI에게 공격자 입장에서 다시 점검하게 해, 데이터 105개가 공개된 문제를 찾아 고쳤습니다.
+- **필요 없으면 멈춥니다.** 다 만든 서비스도 명령 150번 중 도움이 된 것이 0번이라 종료했습니다.
+- **쓰는 사람에게 맞춥니다.** 담당자가 명령어를 어려워해서, 설치 없이 실행되는 파일 하나로 바꿨습니다.
+- **위험한 정보는 처음부터 갖지 않습니다.** 대화 원문은 저장하지 않고, 결과도 7일 뒤 지웁니다.
+
+#### 프로젝트
+
+| 프로젝트 | 한 줄 | 지금 |
+| --- | --- | --- |
+| [단톡 시상식](https://recap.flowanyway.com) | 카카오톡 대화를 연말 시상식으로 보여 주는 웹앱 | 운영 중 |
+| [FlowAnyway](https://github.com/BYEONGJUN33/flowanyway) | AI 코딩 도구가 해결책을 찾아 쓰는 MCP 서비스 | 수요가 없는 것을 확인하고 종료 |
+| [플로토피아](https://www.roblox.com/games/98177344079190) | 집을 짓고 설계도를 나누는 로블록스 게임 | 공개 베타 |
+
+회사에서 만든 전자책 자동화 도구와 사내 시스템은 코드를 공개할 수 없어 포트폴리오에 정리했습니다.
+
+✉️ bbj6887@gmail.com · 📝 [블로그](https://jun-java.tistory.com)
