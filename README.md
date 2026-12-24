@@ -38,8 +38,8 @@
 
 <br>
 
-감사합니다 좋은 하루 되세요.
+감사합니다. 좋은 하루 되세요.
 
 <br>
 
-✉️ bbj6887@gmail.com · 📝 [블로그](https://jun-java.tistory.com)
+📂 [포트폴리오](https://app.notion.com/p/43fbe55f6afe81ba93afd8fe5a0489ec) · ✉️ bbj6887@gmail.com · 📝 [블로그](https://jun-java.tistory.com)
