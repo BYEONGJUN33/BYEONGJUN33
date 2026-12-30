@@ -28,7 +28,7 @@
 | 프로젝트 | 한 줄 | 지금 |
 | --- | --- | --- |
 | [단톡 시상식](https://recap.flowanyway.com) | 카카오톡 대화를 연말 시상식으로 보여 주는 웹앱 ([예시 결과](https://recap.flowanyway.com/r/demo)) | 운영 중 |
-| [FlowAnyway](https://github.com/BYEONGJUN33/flowanyway) | AI 코딩 도구가 해결책을 찾아 쓰는 MCP 서비스 | 기획의 실수를 확인하고 종료 |
+| [FlowAnyway](https://flowanyway.com) | AI 코딩 도구가 해결책을 찾아 쓰는 MCP 서비스 | 기획의 실수를 확인하고 종료 |
 | [플로토피아](https://www.roblox.com/games/98177344079190) | 로블록스 게임 | 공개 운영 중 |
 
 <br>
